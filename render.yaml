@@ -1,0 +1,16 @@
+services:
+  - type: web
+    runtime: node
+    name: campus-lost-found-api
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 24.11.1
+      - key: SQLITE_DB_PATH
+        value: ./campus_lost_found.db
+      - key: FRONTEND_URL
+        value: https://frontend-henna-five-tntdne5rxp.vercel.app
