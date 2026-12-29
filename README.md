@@ -108,3 +108,7 @@ New reports are always created with the `Open` status.
 ## Security
 
 Do not commit `node_modules`, `.env` files, SQLite database files, or other secrets. Environment variable examples are provided instead.
+
+## Deployed Frontend
+
+- Vercel: https://frontend-henna-five-tntdne5rxp.vercel.app
