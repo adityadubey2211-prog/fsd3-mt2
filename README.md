@@ -11,7 +11,7 @@ A full-stack MERN application for reporting, browsing, searching, filtering, and
 
 - React.js with Vite
 - Node.js and Express.js
-- MongoDB and Mongoose
+- SQLite
 
 ## Mandatory Folder Structure
 
@@ -38,9 +38,9 @@ fsd3-mt2/
 
 ## Local Setup
 
-### 1. Start MongoDB
+### 1. SQLite database
 
-Create a local MongoDB database named `CampusLostFoundDB`, or use a MongoDB Atlas connection string.
+SQLite needs no separate database server. The backend automatically creates `campus_lost_found.db` and the `items` table.
 
 ### 2. Backend
 
@@ -51,7 +51,7 @@ npm install
 npm run dev
 ```
 
-Update `MONGODB_URI` in `backend/.env` if needed. The backend runs at `http://localhost:5000`.
+Update `SQLITE_DB_PATH` in `backend/.env` if needed. The backend runs at `http://localhost:5000`.
 
 ### 3. Frontend
 
@@ -94,7 +94,7 @@ New reports are always created with the `Open` status.
 3. Set build command to `npm install`.
 4. Set start command to `npm start`.
 5. Add environment variables:
-   - `MONGODB_URI=<your MongoDB Atlas connection string>`
+   - `SQLITE_DB_PATH=./campus_lost_found.db`
    - `FRONTEND_URL=<your deployed frontend URL>`
 
 ### Frontend
@@ -107,4 +107,4 @@ New reports are always created with the `Open` status.
 
 ## Security
 
-Do not commit `node_modules`, `.env` files, MongoDB credentials, or other secrets. Environment variable examples are provided instead.
+Do not commit `node_modules`, `.env` files, SQLite database files, or other secrets. Environment variable examples are provided instead.
